@@ -1,0 +1,197 @@
+/* style.css */
+
+/* ========================================= */
+/* 1. VARIABEL WARNA */
+/* ========================================= */
+:root {
+    --neraca-orange: #FF5722;       /* Oranye Utama */
+    --neraca-dark: #0A0A0A;         /* Hitam Sangat Gelap (untuk Navbar & Footer) */
+    --neraca-background: #1C1C1C;   /* Hitam Lebih Lembut (untuk Body/Section Gelap) */
+    --neraca-light: #F8F9FA;        /* Putih/Terang (untuk Font) */
+    --neraca-soft-orange: #FF7043;  /* Oranye Hover */
+}
+
+/* ========================================= */
+/* 2. GLOBAL / BODY */
+/* ========================================= */
+.lpm-body {
+    /* Background dan Font Default */
+    background-color: var(--neraca-background) !important;
+    color: var(--neraca-light) !important;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Text Color Hooks */
+.text-neraca-orange {
+    color: var(--neraca-orange) !important;
+}
+
+/* Menghilangkan garis bawah pada semua tautan kecuali saat hover */
+a {
+    text-decoration: none !important;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    text-decoration: underline !important;
+    color: var(--neraca-orange) !important; /* Warna hover untuk tautan biasa */
+}
+
+/* ========================================= */
+/* 3. NAVBAR */
+/* ========================================= */
+.lpm-navbar {
+    background-color: var(--neraca-dark) !important;
+    border-bottom: 3px solid var(--neraca-orange);
+}
+
+.lpm-logo-img {
+    height: 30px;
+    margin-right: 8px;
+    /* Optional: Memberi sedikit border untuk menonjol */
+    border: 1px solid var(--neraca-orange);
+}
+
+.lpm-nav-link {
+    color: var(--neraca-light) !important; /* Font Putih */
+    font-weight: bold;
+}
+
+.lpm-nav-link:hover {
+    color: var(--neraca-orange) !important; /* Font Oranye saat hover */
+}
+
+/* Tombol Anggota (Outline Putih di Navbar) */
+.lpm-btn-anggota {
+    color: var(--neraca-light) !important;
+    border-color: var(--neraca-light) !important;
+}
+.lpm-btn-anggota:hover {
+    background-color: var(--neraca-orange) !important;
+    border-color: var(--neraca-orange) !important;
+    color: var(--neraca-dark) !important; /* Teks Hitam saat hover */
+}
+
+
+/* ========================================= */
+/* 4. HERO SECTION */
+/* ========================================= */
+.lpm-hero-section {
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    /* Gantikan placeholder background */
+    background: url('assets/hero-placeholder.jpg') no-repeat center center/cover;
+}
+
+.lpm-hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); /* Overlay gelap */
+}
+
+.lpm-hero-content {
+    position: relative;
+    z-index: 1;
+    text-align: left;
+    padding-left: 50px;
+}
+.lpm-hero-content h1 {
+    font-weight: 900;
+}
+.lpm-hero-content p {
+    color: var(--neraca-light); /* Memastikan deskripsi berwarna putih */
+}
+
+/* Tombol CTA Utama (Solid Oranye) */
+.lpm-btn-cta {
+    background-color: var(--neraca-orange) !important;
+    border-color: var(--neraca-orange) !important;
+    color: var(--neraca-dark) !important; /* Teks Hitam */
+    font-weight: bold;
+}
+.lpm-btn-cta:hover {
+    background-color: var(--neraca-soft-orange) !important;
+    border-color: var(--neraca-soft-orange) !important;
+}
+
+/* Tombol Login (Outline Putih) */
+.lpm-btn-login {
+    color: var(--neraca-light) !important;
+    border-color: var(--neraca-light) !important;
+}
+.lpm-btn-login:hover {
+    background-color: var(--neraca-orange) !important;
+    border-color: var(--neraca-orange) !important;
+    color: var(--neraca-dark) !important; /* Teks Hitam saat hover */
+}
+
+
+/* ========================================= */
+/* 5. SECTIONS & TITLES */
+/* ========================================= */
+.lpm-section-title {
+    font-weight: 700;
+    border-bottom: 2px solid var(--neraca-orange);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* Section Berlatar Gelap (Sama dengan body) */
+.lpm-section-dark {
+    background-color: var(--bs-neraca-background) !important;
+    color: var(--neraca-light) !important;
+}
+
+/* Section Berlatar Terang (Harus memiliki Font Gelap untuk Visibilitas) */
+.lpm-section {
+    background-color: var(--neraca-light) !important; /* Putih */
+    color: var(--neraca-dark) !important; /* Font Hitam */
+}
+/* Memastikan konten di dalam section terang tetap gelap */
+.lpm-section h3, .lpm-section p {
+    color: var(--neraca-dark) !important; 
+}
+
+
+/* ========================================= */
+/* 6. CARD PRODUK & VISI/MISI */
+/* ========================================= */
+.lpm-vision-card, .lpm-mision-card, .lpm-product-card {
+    background-color: #282828 !important; /* Kartu abu-abu gelap */
+    border: 1px solid var(--neraca-orange) !important; 
+}
+
+.lpm-vision-card h3, .lpm-mision-card h3 {
+    color: var(--neraca-orange) !important;
+}
+
+.lpm-product-card .card-text {
+    color: var(--neraca-light) !important; /* Deskripsi produk tetap putih */
+}
+
+.lpm-product-img {
+    border-bottom: 3px solid var(--neraca-orange);
+}
+
+/* ========================================= */
+/* 7. FOOTER */
+/* ========================================= */
+.lpm-footer {
+    background-color: var(--neraca-dark) !important;
+    color: var(--neraca-light) !important;
+    border-top: 3px solid var(--neraca-orange);
+}
+
+.lpm-footer a {
+    color: var(--neraca-light) !important; /* Link footer putih */
+}
+
+.lpm-footer a:hover {
+    color: var(--neraca-orange) !important; /* Link footer oranye hover */
+}
